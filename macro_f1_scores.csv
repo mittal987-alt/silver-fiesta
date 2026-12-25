@@ -1,0 +1,8 @@
+scenario,Multinomial NB,Logistic Regression,Linear SVM
+Validation set,1.0,1.0,1.0
+Test set,1.0,1.0,1.0
+"Test, first 6 words",0.6597,0.2779,0.2978
+"Test, first 12 words",0.88,0.5123,0.7051
+"Test, first 25 words",1.0,0.6577,0.9039
+"Test, 15% OCR noise",0.9884,0.979,1.0
+"Test, 25% OCR noise",0.9677,0.8161,0.9381

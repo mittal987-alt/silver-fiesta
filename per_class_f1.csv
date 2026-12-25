@@ -1,0 +1,10 @@
+scenario,model,contract,id_proof,invoice,other,support_ticket
+Test set,Multinomial NB,1.0,1.0,1.0,1.0,1.0
+Test set,Logistic Regression,1.0,1.0,1.0,1.0,1.0
+Test set,Linear SVM,1.0,1.0,1.0,1.0,1.0
+"Test, first 12 words",Multinomial NB,1.0,0.842,0.787,0.771,1.0
+"Test, first 12 words",Logistic Regression,0.0,0.985,0.103,0.474,1.0
+"Test, first 12 words",Linear SVM,0.441,1.0,0.52,0.565,1.0
+"Test, 25% OCR noise",Multinomial NB,0.979,0.952,1.0,0.935,0.972
+"Test, 25% OCR noise",Logistic Regression,0.606,0.821,0.986,0.667,1.0
+"Test, 25% OCR noise",Linear SVM,0.93,0.9,1.0,0.86,1.0
